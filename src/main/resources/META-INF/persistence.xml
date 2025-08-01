@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+    <persistence-unit name="BankingPU" transaction-type="JTA">
+        <jta-data-source>jdbc/banksystem_assignment_connection</jta-data-source>
+
+        <class>lk.jiat.app.model.User</class>
+        <class>lk.jiat.app.model.Account</class>
+        <class>lk.jiat.app.model.UserType</class>
+        <class>lk.jiat.app.model.Transaction</class>
+        <class>lk.jiat.app.model.Bank</class>
+        <class>lk.jiat.app.model.InterestRate</class>
+        <class>lk.jiat.app.model.AccountType</class>
+        <class>lk.jiat.app.model.TransactionType</class>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQL8Dialect"/>
+            <property name="hibernate.show_sql" value="true"/>
+            <property name="hibernate.format_sql" value="true"/>
+            <property name="hibernate.hbm2ddl.auto" value="validate"/>
+
+            <property name="jakarta.persistence.sharedCache.mode" value="NONE"/>
+        </properties>
+    </persistence-unit>
+</persistence>
